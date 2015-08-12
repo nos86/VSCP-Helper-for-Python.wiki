@@ -29,7 +29,7 @@ This function allows to send a string (`msg`) to server. It's a blocking routine
 
 
 Variables are:<br/>
-*`connected`: boolean variable that indicates if websocket is connected or not
+*`connected`: boolean variable that indicates if websocket is connected or not<br/>
 *`seed`: string variable that contains the seed sent by websocket for authentication
 
 
