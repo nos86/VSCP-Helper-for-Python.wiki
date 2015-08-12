@@ -38,7 +38,7 @@ Example how-to you this class:
     def receiveEvent(self, msg):
         print(msg.message)
     
-    ws = websocket(hostname=hostname, port=port, eventCallback = receiveEvent, debug=True) 
+    ws = websocket(hostname='127.0.0.1', port=8080, eventCallback = receiveEvent, debug=True) 
     ws.send("C;NOOP")
 
 
