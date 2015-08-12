@@ -28,7 +28,7 @@ If zero is passed as argument, ValueError will be risen
 This function allows to send a string (`msg`) to server. It's a blocking routine that returns the answer from websocket. Returned object is `vschelper.websocket.answer`. If server do not answer in time, `VSCPException` is risen with code: _VSCP_ERROR_TIMEOUT_
 
 
-Variables are:
+Variables are:<br/>
 *`connected`: boolean variable that indicates if websocket is connected or not
 *`seed`: string variable that contains the seed sent by websocket for authentication
 
